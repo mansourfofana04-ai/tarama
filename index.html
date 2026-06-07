@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Tarama — Cuisine Ivoirienne & Internationale</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">TARAMA</span>
+    </div>
+    <div class="nav-links">
+      <a href="#about">À propos</a>
+      <a href="#menu">La Carte</a>
+      <a href="#formules">Formules</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#vibes">Ambiance</a>
+      <a href="#localisation">Localisation</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="#" target="_blank" class="nav-social"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" target="_blank" class="nav-social"><i class="fab fa-instagram"></i></a>
+      <a href="#contact" class="btn-reserve">Réserver une table</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">À propos</a>
+    <a href="#menu" class="mobile-link">La Carte</a>
+    <a href="#formules" class="mobile-link">Formules</a>
+    <a href="#actualites" class="mobile-link">Actualités</a>
+    <a href="#vibes" class="mobile-link">Ambiance</a>
+    <a href="#localisation" class="mobile-link">Localisation</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="mobile-link btn-reserve-mobile">Réserver une table</a>
+  </div>
+
+  <!-- ========== HERO SLIDER ========== -->
+  <section class="hero" id="home">
+    <div class="slides">
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80')"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80')"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1600&q=80')"></div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Cuisine Ivoirienne & Internationale</p>
+      <h1 class="hero-title">TARAMA</h1>
+      <p class="hero-sub">L'institution de Cocody — saveurs authentiques depuis toujours</p>
+      <a href="#contact" class="btn-hero">Réserver une table</a>
+    </div>
+    <div class="slider-dots" id="sliderDots"></div>
+    <button class="slider-arrow prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-arrow next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+  </section>
+
+  <!-- ========== EXPERIENCES ========== -->
+  <section class="experiences">
+    <div class="container">
+      <h2 class="section-title">Nos Expériences</h2>
+      <p class="section-sub">Découvrez les différentes facettes de Tarama, de notre cuisine authentique à notre ambiance chaleureuse.</p>
+      <div class="exp-grid">
+        <a href="#menu" class="exp-card">
+          <div class="exp-icon"><i class="fas fa-utensils"></i></div>
+          <span class="exp-tag">Gastronomie</span>
+          <h3>La Table Tarama</h3>
+          <p>Une cuisine ivoirienne authentique et internationale, préparée avec des ingrédients frais et de qualité.</p>
+          <span class="exp-link">Découvrir la carte →</span>
+        </a>
+        <a href="#menu" class="exp-card">
+          <div class="exp-icon"><i class="fas fa-fish"></i></div>
+          <span class="exp-tag">Spécialité</span>
+          <h3>Fruits de Mer</h3>
+          <p>Homard, poissons grillés et fruits de mer frais — nos spécialités que les habitués ne ratent jamais.</p>
+          <span class="exp-link">Voir le menu →</span>
+        </a>
+        <a href="#vibes" class="exp-card">
+          <div class="exp-icon"><i class="fas fa-music"></i></div>
+          <span class="exp-tag">Ambiance</span>
+          <h3>Cadre & Musique</h3>
+          <p>Un espace sympa avec bonne musique, discret et chic — idéal pour dîner ou passer du bon temps.</p>
+          <span class="exp-link">Voir les photos →</span>
+        </a>
+        <a href="#contact" class="exp-card">
+          <div class="exp-icon"><i class="fas fa-users"></i></div>
+          <span class="exp-tag">Événements</span>
+          <h3>Repas & Réceptions</h3>
+          <p>En famille, entre amis ou en réunion d'affaires — Tarama s'adapte à tous vos moments importants.</p>
+          <span class="exp-link">Nous contacter →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== À PROPOS ========== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Intérieur Tarama" />
+        <div class="about-img-badge">Institution de Cocody</div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">À propos de nous</span>
+        <h2>La saveur authentique <em>de Cocody</em></h2>
+        <p>Niché rue des Papayers, derrière la CIE de St Jean à Cocody, le Restaurant Tarama est une institution du quartier. Un lieu discret, propre et chaleureux où l'on vient pour se régaler et se ressourcer loin de l'agitation de la ville.</p>
+        <p>Sous la houlette d'une patronne sympathique et d'une équipe de serveurs professionnels, Tarama propose une cuisine ivoirienne authentique et internationale, préparée avec soin et des ingrédients frais. Un menu varié où chacun trouve son bonheur.</p>
+        <div class="horaires">
+          <h4><i class="fas fa-clock"></i> Horaires d'ouverture</h4>
+          <div class="horaire-grid">
+            <div class="horaire-item">
+              <span>Lundi – Samedi</span>
+              <span>11H – 22H</span>
+            </div>
+            <div class="horaire-item">
+              <span>Dimanche</span>
+              <span>Fermé</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LA CARTE ========== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <span class="section-label center">Notre Cuisine</span>
+      <h2 class="section-title">La Carte</h2>
+      <p class="section-sub">Des plats ivoiriens et internationaux préparés avec des ingrédients frais. Prix à confirmer avec le restaurant.</p>
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="ivoirien">Ivoirien</button>
+        <button class="tab-btn" data-tab="merPoisson">Mer & Poisson</button>
+        <button class="tab-btn" data-tab="viandes">Viandes</button>
+        <button class="tab-btn" data-tab="boissons">Boissons</button>
+      </div>
+
+      <div class="menu-content active" id="ivoirien">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Kedjenou de Poulet</h4>
+              <p>Poulet mijoté aux épices ivoiriennes, servi avec attiéké ou riz</p>
+            </div>
+            <span class="menu-price">3 500 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Aloco Poisson</h4>
+              <p>Banane plantain frite, poisson braisé, sauce tomate pimentée maison</p>
+            </div>
+            <span class="menu-price">3 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Foutou Banane & Soupe</h4>
+              <p>Foutou banane traditionnel, soupe graine ou soupe feuilles</p>
+            </div>
+            <span class="menu-price">3 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Attiéké Garni</h4>
+              <p>Attiéké frais, poisson braisé ou poulet, légumes, sauce tomate</p>
+            </div>
+            <span class="menu-price">2 500 FCFA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="merPoisson">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Homard Grillé</h4>
+              <p>Homard frais grillé, beurre citronné, légumes de saison — spécialité de la maison</p>
+            </div>
+            <span class="menu-price">À partir de 15 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Poisson Braisé</h4>
+              <p>Poisson frais braisé au feu de bois, attiéké ou frites, sauce tomate</p>
+            </div>
+            <span class="menu-price">4 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Crevettes Sautées</h4>
+              <p>Crevettes fraîches sautées à l'ail, herbes, riz parfumé</p>
+            </div>
+            <span class="menu-price">6 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Capitaine Frit</h4>
+              <p>Filet de capitaine frit croustillant, sauce tartare maison, frites</p>
+            </div>
+            <span class="menu-price">5 000 FCFA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="viandes">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Poulet Braisé (entier)</h4>
+              <p>Poulet entier braisé, marinade épices locales, attiéké ou frites</p>
+            </div>
+            <span class="menu-price">7 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Poulet Braisé (demi)</h4>
+              <p>Demi-poulet braisé, marinade maison, attiéké ou frites</p>
+            </div>
+            <span class="menu-price">4 000 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Brochettes de Bœuf</h4>
+              <p>Brochettes de bœuf marinées, grillées au feu de bois, sauce pimentée</p>
+            </div>
+            <span class="menu-price">3 500 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Ragoût de Bœuf</h4>
+              <p>Bœuf mijoté aux légumes, sauce tomate épicée, riz blanc</p>
+            </div>
+            <span class="menu-price">4 000 FCFA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="boissons">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Jus de Bissap</h4>
+              <p>Bissap frais, sucre de canne, menthe — la boisson ivoirienne par excellence</p>
+            </div>
+            <span class="menu-price">500 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Jus de Gingembre</h4>
+              <p>Gingembre frais, citron vert, sucre de canne — rafraîchissant et tonique</p>
+            </div>
+            <span class="menu-price">500 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Bières & Softs</h4>
+              <p>Sélection de bières locales et internationales, sodas, eaux</p>
+            </div>
+            <span class="menu-price">À partir de 800 FCFA</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h4>Jus de Fruit Frais</h4>
+              <p>Mangue, ananas, papaye — pressés à la commande</p>
+            </div>
+            <span class="menu-price">1 000 FCFA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULES ========== -->
+  <section class="formules" id="formules">
+    <div class="container">
+      <span class="section-label center">Nos Offres</span>
+      <h2 class="section-title">Découvrez nos formules</h2>
+      <div class="formules-grid">
+        <div class="formule-card">
+          <div class="formule-icon"><i class="fas fa-sun"></i></div>
+          <h3>Déjeuner du Midi</h3>
+          <p>Un repas complet et savoureux pour votre pause déjeuner. Plat ivoirien ou international au choix, boisson incluse.</p>
+          <span class="formule-price">À partir de 3 000 FCFA</span>
+        </div>
+        <div class="formule-card featured">
+          <div class="formule-badge">Populaire</div>
+          <div class="formule-icon"><i class="fas fa-star"></i></div>
+          <h3>Menu Homard</h3>
+          <p>La spécialité de la maison. Homard frais grillé, accompagnements au choix — une expérience que les habitués adorent.</p>
+          <span class="formule-price">À partir de 15 000 FCFA</span>
+        </div>
+        <div class="formule-card">
+          <div class="formule-icon"><i class="fas fa-users"></i></div>
+          <h3>Repas de Groupe</h3>
+          <p>Pour vos réunions de famille, dîners d'affaires ou repas entre amis. Menu adapté à votre groupe sur réservation.</p>
+          <span class="formule-price">Sur devis</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACTUALITES ========== -->
+  <section class="actualites" id="actualites">
+    <div class="container">
+      <span class="section-label center">News</span>
+      <h2 class="section-title">Nos Actualités</h2>
+      <p class="section-sub">Restez informé de nos dernières nouvelles et offres spéciales.</p>
+      <div class="actu-grid">
+        <div class="actu-card">
+          <div class="actu-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Menu saison" />
+            <span class="actu-tag">Menu</span>
+          </div>
+          <div class="actu-body">
+            <span class="actu-date">Juin 2026</span>
+            <h3>Plats du moment</h3>
+            <p>Découvrez nos nouvelles propositions de saison avec des produits frais directement sélectionnés au marché.</p>
+          </div>
+        </div>
+        <div class="actu-card">
+          <div class="actu-img">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Ambiance soirée" />
+            <span class="actu-tag">Ambiance</span>
+          </div>
+          <div class="actu-body">
+            <span class="actu-date">Tous les soirs</span>
+            <h3>Soirées musicales</h3>
+            <p>Venez profiter de notre ambiance musicale et d'un cadre chaleureux, idéal pour terminer la journée entre amis.</p>
+          </div>
+        </div>
+        <div class="actu-card">
+          <div class="actu-img">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Fruits de mer" />
+            <span class="actu-tag">Spécialité</span>
+          </div>
+          <div class="actu-body">
+            <span class="actu-date">En permanence</span>
+            <h3>Homard & Fruits de Mer</h3>
+            <p>Notre spécialité maison disponible tous les jours — à ne pas manquer si vous passez chez Tarama.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AMBIANCE ========== -->
+  <section class="vibes" id="vibes">
+    <div class="container">
+      <span class="section-label center">Ambiance</span>
+      <h2 class="section-title">L'Univers Tarama</h2>
+
+      <div class="vibes-item">
+        <div class="vibes-img">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Cadre Tarama" />
+        </div>
+        <div class="vibes-text">
+          <h3>Le Cadre</h3>
+          <p>Un restaurant au cadre soft, propre et soigné, situé rue des Papayers derrière la CIE de St Jean à Cocody. Un endroit discret et chic qui invite à la détente, loin de l'agitation de la ville.</p>
+        </div>
+      </div>
+
+      <div class="vibes-item reverse">
+        <div class="vibes-img">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Ambiance Tarama" />
+        </div>
+        <div class="vibes-text">
+          <h3>L'Ambiance</h3>
+          <p>Espace sympa avec bonne musique, accueil chaleureux de notre patronne et service soigné. Que vous soyez en famille, entre amis ou en amoureux, Tarama crée l'atmosphère parfaite pour un bon repas.</p>
+        </div>
+      </div>
+
+      <div class="vibes-item">
+        <div class="vibes-img">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Cuisine Tarama" />
+        </div>
+        <div class="vibes-text">
+          <h3>La Cuisine</h3>
+          <p>Menu très varié où chacun s'y retrouve — cuisine ivoirienne authentique, fruits de mer frais, viandes grillées et plats internationaux. Chaque repas est préparé avec soin et des ingrédients de qualité.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIE ========== -->
+  <section class="galerie">
+    <div class="container">
+      <span class="section-label center">Galerie</span>
+      <h2 class="section-title">Notre Galerie</h2>
+      <p class="section-sub">Un aperçu de l'expérience Tarama : notre cadre, nos plats, notre ambiance.</p>
+      <div class="galerie-grid">
+        <div class="galerie-item large">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant" />
+        </div>
+        <div class="galerie-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Plat" />
+        </div>
+        <div class="galerie-item">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=600&q=80" alt="Boisson" />
+        </div>
+        <div class="galerie-item">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Ambiance" />
+        </div>
+        <div class="galerie-item">
+          <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=600&q=80" alt="Plat 2" />
+        </div>
+        <div class="galerie-item large">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Intérieur" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOCALISATION ========== -->
+  <section class="localisation" id="localisation">
+    <div class="container">
+      <span class="section-label center">Nous trouver</span>
+      <h2 class="section-title">Notre Localisation</h2>
+      <p class="section-sub">Venez nous rendre visite rue des Papayers, derrière la CIE de St Jean à Cocody, Abidjan.</p>
+      <div class="localisation-wrapper">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.054!2d-3.9891!3d5.3614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x102381cf6b1f59b7%3A0x0!2zUmVzdGF1cmFudCBUYXJhbWEsIFJ1ZSBkZXMgUGFwYXllcnMsIENvY29keSwgQWJpZGphbg!5e0!3m2!1sfr!2sci!4v1717700000000"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localisation Restaurant Tarama">
+          </iframe>
+        </div>
+        <div class="localisation-info">
+          <div class="loc-card">
+            <div class="loc-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Adresse</h4>
+              <p>Rue des Papayers<br/>Derrière la CIE de St Jean<br/>Cocody, Abidjan — Côte d'Ivoire</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Téléphone</h4>
+              <p>+225 22 48 88 05</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Horaires</h4>
+              <p>Lundi – Samedi : 11H – 22H<br/>Dimanche : Fermé</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon"><i class="fas fa-car"></i></div>
+            <div>
+              <h4>Accès</h4>
+              <p>Situé derrière la CIE de St Jean à Cocody. Facilement accessible depuis le Boulevard de France.</p>
+            </div>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/Restaurant+Tarama+Cocody+St+Jean+Abidjan"
+            target="_blank"
+            class="btn-directions">
+            <i class="fas fa-location-arrow"></i>
+            Obtenir l'itinéraire
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVATION ========== -->
+  <section class="reservation" id="contact">
+    <div class="container">
+      <span class="section-label center">Réservation</span>
+      <h2 class="section-title">Faire une réservation</h2>
+      <p class="section-sub">Réservez votre table chez Tarama. Votre message nous parviendra directement sur WhatsApp.</p>
+      <div class="reservation-wrapper">
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nom et prénoms</label>
+              <input type="text" placeholder="Votre nom complet" required />
+            </div>
+            <div class="form-group">
+              <label>Contact</label>
+              <input type="tel" placeholder="+225 XX XX XX XX XX" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre de personnes</label>
+              <input type="number" placeholder="2" min="1" max="50" required />
+            </div>
+            <div class="form-group">
+              <label>Date souhaitée</label>
+              <input type="date" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Heure souhaitée</label>
+              <input type="time" min="11:00" max="21:30" />
+            </div>
+            <div class="form-group">
+              <label>Formule</label>
+              <select>
+                <option value="">Choisissez une formule</option>
+                <option>Déjeuner du Midi</option>
+                <option>Menu Homard</option>
+                <option>Repas de Groupe</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">Réserver via WhatsApp</button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> WhatsApp ouvert ! Votre message de réservation est prêt à envoyer.
+          </div>
+        </form>
+        <div class="reservation-info">
+          <h3>Informations de contact</h3>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Rue des Papayers, derrière la CIE de St Jean, Cocody, Abidjan</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+225 22 48 88 05</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Lundi – Samedi : 11H – 22H / Dimanche : Fermé</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-comment"></i>
+            <span>Contactez-nous via WhatsApp ou téléphone pour toute demande spéciale.</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/2252722488805" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">TARAMA</span>
+        <p>Cuisine Ivoirienne & Internationale.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/2252722488805" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Rue des Papayers, derrière la CIE de St Jean</p>
+        <p>Cocody, Abidjan</p>
+        <p>+225 22 48 88 05</p>
+      </div>
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <p>Lun – Sam : 11H – 22H</p>
+        <p>Dimanche : Fermé</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#about">À propos</a>
+        <a href="#menu">La Carte</a>
+        <a href="#formules">Formules</a>
+        <a href="#localisation">Localisation</a>
+        <a href="#contact">Réserver</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Restaurant Tarama. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2252722488805" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Réserver</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
